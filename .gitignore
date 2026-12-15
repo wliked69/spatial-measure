@@ -1,0 +1,52 @@
+# Gradle files
+.gradle/
+.kotlin/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+/.scratch/
+.env
+.env.*
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.apks
+*.aab
+*.idsig
+output.json
+
+# Only the installer script belongs in source control.
+/releases/*
+!/releases/Install-Ruler.cmd
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
