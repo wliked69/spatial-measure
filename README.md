@@ -35,7 +35,9 @@ PICO Spatial SDK 6.1.9 / Mixed Stage，要求 Android API 35+、arm64-v8a、手�
 
 ## 安装
 
-仓库仅包含源码和安装脚本，不含 APK。从源码安装时，先配置 JDK 21 和 Android SDK 35，在项目根目录用 PowerShell 运行：
+**直接安装**：在 [GitHub Releases](https://github.com/wliked69/spatial-measure/releases/latest) 下载 APK，不要选源码压缩包。使用本版安装脚本时，将 [SpatialRuler-1.4.10-area.apk](https://github.com/wliked69/spatial-measure/releases/download/v1.4.10/SpatialRuler-1.4.10-area.apk) 放到 `releases/Install-Ruler.cmd` 旁边，跳过编译步骤。此 APK 使用调试签名。
+
+**从源码编译（可选）**：先配置 JDK 21 和 Android SDK 35，在项目根目录用 PowerShell 运行：
 
 ```powershell
 .\gradlew.bat testDebugUnitTest assembleDebug --no-daemon
